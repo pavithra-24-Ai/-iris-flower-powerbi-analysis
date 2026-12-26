@@ -44,9 +44,12 @@ The project uses the Iris Flower Dataset, which contains 150 observations belong
 - Clean botanical-themed dashboard design
 
 ## How to Open
+
 1. Download or clone this repository.
-2. Open the `.pbip` file using Power BI Desktop.
-3. Explore the report pages and interactive visuals.
+2. Open the `Iris_Dashboard` folder.
+3. Double-click `Iris.pbip` to open the project in Power BI Desktop.
+4. Click **Refresh** to update the data if required.
+5. Explore all six report pages and interactive visualizations.
 
 ## Project Purpose
 This project was developed as part of a Data Analytics Internship to gain practical experience in data analysis, visualization, and business intelligence using Power BI.
